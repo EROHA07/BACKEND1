@@ -1,0 +1,14 @@
+{
+  "name": "assignment1-movies-api",
+  "version": "1.0.0",
+  "description": "Pure Node.js REST API for Assignment 1 - Movies variant",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=22"
+  }
+}

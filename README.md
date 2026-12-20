@@ -90,11 +90,3 @@ assignment1/
 └── README.md
 ```
 
-## Postman
-Import `postman/assignment1.postman_collection.json` into Postman. The collection includes the seven main routes and four error-case requests.
-
-## AI usage statement
-OpenAI ChatGPT was used to help generate and review the initial project structure, implementation, README, and Postman collection. The student should run, test, understand, and be able to explain the submitted code.
-
-## Git submission reminder
-The assignment rubric requires at least five meaningful commits spread over the work period. Create commits as you implement and test the project; do not make five empty commits at the end. Submit the public GitHub repository link and a ZIP archive without `node_modules` to Moodle.
